@@ -1,13 +1,12 @@
 import random
 
-value = random.randint(1, 10)
+coin = random.choice(["head", "tails"])
+print(coin)
 
-print(value)
+number = random.randint(1,10)
+print(number)
 
-cards = ["a", "b", "c"]
-
+cards = ["A", "B", "C"]
 random.shuffle(cards)
-
 for card in cards:
-
     print(card)
