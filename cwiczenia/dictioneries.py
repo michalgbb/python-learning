@@ -3,6 +3,8 @@ spacecraft = {"name": "Moon", "distance": "384 400"}
 print(spacecraft)
 #wyswietla konkrtena wartosc
 print(spacecraft["name"])
+#lub wyswietl pozycje 1
+print(spacecraft[1])
 #dodaje kolejny klucz + wartość
 spacecraft["color"] = "white"
 #wyświetla cały słownik - dict
