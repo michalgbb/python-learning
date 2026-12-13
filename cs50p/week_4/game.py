@@ -7,7 +7,6 @@ def random_int(level):
             return random_num
         else :
             level = input("Level: ")
-            continue
 
 def check_number(x2):
     while True:
@@ -16,7 +15,6 @@ def check_number(x2):
             return x2
         else :
             x2 = input("Guess: ")
-            continue
 
 
 def main():
@@ -30,14 +28,11 @@ def main():
         number = check_number(number)
 
         if random_num == number:
-            return print("Just right!")  
+            print("Just right!")
+            return   
         elif random_num > number:
             print("Too small!")
         elif random_num < number:
             print("Too large!")
             
-    
-    
-     
-
 main()
