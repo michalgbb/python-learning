@@ -1,20 +1,26 @@
 import requests
-import json #json.dumps(), indent = 2(dwie kolumny wyswietlania)
+import json
 
 def main():
-
+    name = input("Artysta: ")
     try:
-        respons = requests.get("https://api.artic.edu/api/v1/artworks/search", {"q": "monet"})
-        # q oznacz query dla tego api tylko dla tego - dokumentacja, monet to artysta. Zamiast
-        #monet mozesz dodac zmienna przez input i poprosic usera o artyste.
+        response = requests.get(
+            "https://itunes.apple.com/search",
+            params={"term": name, "limit": 1}
+        )
+        response.raise_for_status()
     except requests.HTTPError:
-        print("Nie moge ukończyć zapytania")
+        print("Couldn't complete request!")
         return
-    
-    # content = json.dumps(respons.json(), indent = 2) #wyswietla nam json ladniej 2 kolumny
-    # print(content)
-    content = respons.json()
-    for result in content["data"]:
-        print(f"* {result["title"]}")
+
+    # content = response.json()
+    # for result in content["results"]:
+    #     print(f"* {result['trackName']}") to wyswietla nazwy a ponizej masz podglad json, to
+    # albo to ponizej 
+
+
+    o = json.dumps(response.json(), indent=2)
+    print(o)
 
 main()
+
