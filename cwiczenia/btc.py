@@ -12,7 +12,7 @@ key = os.getenv("COINCAP_API_KEY")
 #     sys.exit("Missing command-line argument")
     
 try:
-    # key = "4268b890178bde29387ad4759c79d06329fef8662c873e7f6d6a574720cc38ef"
+    
 
     symbol = "bitcoin"
     
