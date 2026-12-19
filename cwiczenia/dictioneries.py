@@ -4,9 +4,10 @@ print(spacecraft)
 #wyswietla konkrtena wartosc
 print(spacecraft["name"])
 #lub wyswietl pozycje 1
-print(spacecraft[1])
+
 #dodaje kolejny klucz + wartość
 spacecraft["color"] = "white"
+spacecraft["color"] = "black"
 #wyświetla cały słownik - dict
 print(spacecraft)
 print(spacecraft.keys())
